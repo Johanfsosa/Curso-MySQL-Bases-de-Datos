@@ -1,0 +1,1001 @@
+{
+    "type": "MySQLNotebook",
+    "version": "1.0",
+    "caption": "DB Notebook",
+    "content": "\\about\nSELECT * FROM cliente;\n\n ALTER TABLE cliente ADD COLUMN prueba_lector VARCHAR(50);\n\n",
+    "options": {
+        "tabSize": 4,
+        "indentSize": 4,
+        "insertSpaces": true,
+        "defaultEOL": "LF",
+        "trimAutoWhitespace": true
+    },
+    "viewState": {
+        "cursorState": [
+            {
+                "inSelectionMode": false,
+                "selectionStart": {
+                    "lineNumber": 4,
+                    "column": 59
+                },
+                "position": {
+                    "lineNumber": 4,
+                    "column": 59
+                }
+            }
+        ],
+        "viewState": {
+            "scrollLeft": 0,
+            "firstPosition": {
+                "lineNumber": 1,
+                "column": 1
+            },
+            "firstPositionDeltaTop": 0
+        },
+        "contributionsState": {
+            "editor.contrib.folding": {},
+            "editor.contrib.wordHighlighter": false
+        }
+    },
+    "contexts": [
+        {
+            "state": {
+                "start": 1,
+                "end": 1,
+                "language": "mysql",
+                "result": {
+                    "type": "text",
+                    "text": [
+                        {
+                            "type": 2,
+                            "content": "Welcome to the DB Notebook.\n\nUse DB Notebooks to explore MySQL data with executable SQL, JavaScript, and TypeScript code blocks.\n\n* Press Ctrl+Enter to execute or re-execute the selected code block.\n* Use Up and Down keys to move between code blocks.\n* Use Ctrl+Up and Ctrl+Down to navigate through the command history.\n\n* Execute \\sql to switch to SQL, \\js to JavaScript and \\ts to TypeScript mode.\n* Execute \\help or \\? for help;",
+                            "language": "ansi"
+                        }
+                    ]
+                },
+                "currentHeight": 192,
+                "currentSet": 1,
+                "statements": [
+                    {
+                        "delimiter": ";",
+                        "span": {
+                            "start": 0,
+                            "length": 6
+                        },
+                        "contentStart": 0,
+                        "state": 0
+                    }
+                ]
+            },
+            "data": []
+        },
+        {
+            "state": {
+                "start": 2,
+                "end": 5,
+                "language": "mysql",
+                "result": {
+                    "type": "resultIds",
+                    "list": [
+                        "5e99e557-c92c-41e6-9264-348d85977bae"
+                    ]
+                },
+                "currentHeight": 352,
+                "currentSet": 0,
+                "statements": [
+                    {
+                        "delimiter": ";",
+                        "span": {
+                            "start": 0,
+                            "length": 22
+                        },
+                        "contentStart": 0,
+                        "state": 0
+                    },
+                    {
+                        "delimiter": ";",
+                        "span": {
+                            "start": 22,
+                            "length": 60
+                        },
+                        "contentStart": 25,
+                        "state": 0
+                    },
+                    {
+                        "delimiter": ";",
+                        "span": {
+                            "start": 82,
+                            "length": 1
+                        },
+                        "contentStart": 81,
+                        "state": 3
+                    }
+                ]
+            },
+            "data": [
+                {
+                    "tabId": "4216f480-38ff-4408-e314-4aea367cf10b",
+                    "resultId": "5e99e557-c92c-41e6-9264-348d85977bae",
+                    "rows": [
+                        {
+                            "0": 1,
+                            "1": "GoldFish Garden",
+                            "2": "Daniel G",
+                            "3": "GoldFish",
+                            "4": "5556901745",
+                            "5": "5556901746",
+                            "6": "False Street 52 2 A",
+                            "7": null,
+                            "8": "San Francisco",
+                            "9": null,
+                            "10": "USA",
+                            "11": "24006",
+                            "12": 19,
+                            "13": "3000.00"
+                        },
+                        {
+                            "0": 3,
+                            "1": "Gardening Associates",
+                            "2": "Anne",
+                            "3": "Wright",
+                            "4": "5557410345",
+                            "5": "5557410346",
+                            "6": "Wall-e Avenue",
+                            "7": null,
+                            "8": "Miami",
+                            "9": "Miami",
+                            "10": "USA",
+                            "11": "24010",
+                            "12": 19,
+                            "13": "6000.00"
+                        },
+                        {
+                            "0": 4,
+                            "1": "Gerudo Valley",
+                            "2": "Link",
+                            "3": "Flaute",
+                            "4": "5552323129",
+                            "5": "5552323128",
+                            "6": "Oaks Avenue nº22",
+                            "7": null,
+                            "8": "New York",
+                            "9": null,
+                            "10": "USA",
+                            "11": "85495",
+                            "12": 22,
+                            "13": "12000.00"
+                        },
+                        {
+                            "0": 5,
+                            "1": "Tendo Garden",
+                            "2": "Akane",
+                            "3": "Tendo",
+                            "4": "55591233210",
+                            "5": "55591233211",
+                            "6": "Null Street nº69",
+                            "7": null,
+                            "8": "Miami",
+                            "9": null,
+                            "10": "USA",
+                            "11": "696969",
+                            "12": 22,
+                            "13": "600000.00"
+                        },
+                        {
+                            "0": 6,
+                            "1": "Lasas S.A.",
+                            "2": "Antonio",
+                            "3": "Lasas",
+                            "4": "34916540145",
+                            "5": "34914851312",
+                            "6": "C/Leganes 15",
+                            "7": null,
+                            "8": "Fuenlabrada",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "28945",
+                            "12": 8,
+                            "13": "154310.00"
+                        },
+                        {
+                            "0": 7,
+                            "1": "Beragua",
+                            "2": "Jose",
+                            "3": "Bermejo",
+                            "4": "654987321",
+                            "5": "916549872",
+                            "6": "C/pintor segundo",
+                            "7": "Getafe",
+                            "8": "Madrid",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "28942",
+                            "12": 11,
+                            "13": "20000.00"
+                        },
+                        {
+                            "0": 8,
+                            "1": "Club Golf Puerta del hierro",
+                            "2": "Paco",
+                            "3": "Lopez",
+                            "4": "62456810",
+                            "5": "919535678",
+                            "6": "C/sinesio delgado",
+                            "7": "Madrid",
+                            "8": "Madrid",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "28930",
+                            "12": 11,
+                            "13": "40000.00"
+                        },
+                        {
+                            "0": 9,
+                            "1": "Naturagua",
+                            "2": "Guillermo",
+                            "3": "Rengifo",
+                            "4": "689234750",
+                            "5": "916428956",
+                            "6": "C/majadahonda",
+                            "7": "Boadilla",
+                            "8": "Madrid",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "28947",
+                            "12": 11,
+                            "13": "32000.00"
+                        },
+                        {
+                            "0": 10,
+                            "1": "DaraDistribuciones",
+                            "2": "David",
+                            "3": "Serrano",
+                            "4": "675598001",
+                            "5": "916421756",
+                            "6": "C/azores",
+                            "7": "Fuenlabrada",
+                            "8": "Madrid",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "28946",
+                            "12": 11,
+                            "13": "50000.00"
+                        },
+                        {
+                            "0": 11,
+                            "1": "Madrileña de riegos",
+                            "2": "Jose",
+                            "3": "Tacaño",
+                            "4": "655983045",
+                            "5": "916689215",
+                            "6": "C/Lagañas",
+                            "7": "Fuenlabrada",
+                            "8": "Madrid",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "28943",
+                            "12": 11,
+                            "13": "20000.00"
+                        },
+                        {
+                            "0": 12,
+                            "1": "Lasas S.A.",
+                            "2": "Antonio",
+                            "3": "Lasas",
+                            "4": "34916540145",
+                            "5": "34914851312",
+                            "6": "C/Leganes 15",
+                            "7": null,
+                            "8": "Fuenlabrada",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "28945",
+                            "12": 8,
+                            "13": "154310.00"
+                        },
+                        {
+                            "0": 13,
+                            "1": "Camunas Jardines S.L.",
+                            "2": "Pedro",
+                            "3": "Camunas",
+                            "4": "34914873241",
+                            "5": "34914871541",
+                            "6": "C/Virgenes 45",
+                            "7": "C/Princesas 2 1ºB",
+                            "8": "San Lorenzo del Escorial",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "28145",
+                            "12": 8,
+                            "13": "16481.00"
+                        },
+                        {
+                            "0": 14,
+                            "1": "Dardena S.A.",
+                            "2": "Juan",
+                            "3": "Rodriguez",
+                            "4": "34912453217",
+                            "5": "34912484764",
+                            "6": "C/Nueva York 74",
+                            "7": null,
+                            "8": "Madrid",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "28003",
+                            "12": 8,
+                            "13": "321000.00"
+                        },
+                        {
+                            "0": 15,
+                            "1": "Jardin de Flores",
+                            "2": "Javier",
+                            "3": "Villar",
+                            "4": "654865643",
+                            "5": "914538776",
+                            "6": "C/ Oña 34",
+                            "7": null,
+                            "8": "Madrid",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "28950",
+                            "12": 30,
+                            "13": "40000.00"
+                        },
+                        {
+                            "0": 16,
+                            "1": "Flores Marivi",
+                            "2": "Maria",
+                            "3": "Rodriguez",
+                            "4": "666555444",
+                            "5": "912458657",
+                            "6": "C/Leganes24",
+                            "7": null,
+                            "8": "Fuenlabrada",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "28945",
+                            "12": 5,
+                            "13": "1500.00"
+                        },
+                        {
+                            "0": 17,
+                            "1": "Flowers, S.A",
+                            "2": "Beatriz",
+                            "3": "Fernandez",
+                            "4": "698754159",
+                            "5": "978453216",
+                            "6": "C/Luis Salquillo4",
+                            "7": null,
+                            "8": "Montornes del valles",
+                            "9": "Barcelona",
+                            "10": "Spain",
+                            "11": "24586",
+                            "12": 5,
+                            "13": "3500.00"
+                        },
+                        {
+                            "0": 18,
+                            "1": "Naturajardin",
+                            "2": "Victoria",
+                            "3": "Cruz",
+                            "4": "612343529",
+                            "5": "916548735",
+                            "6": "Plaza Magallón 15",
+                            "7": null,
+                            "8": "Madrid",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "28011",
+                            "12": 30,
+                            "13": "5050.00"
+                        },
+                        {
+                            "0": 19,
+                            "1": "Golf S.A.",
+                            "2": "Luis",
+                            "3": "Martinez",
+                            "4": "916458762",
+                            "5": "912354475",
+                            "6": "C/Estancado",
+                            "7": null,
+                            "8": "Santa cruz de Tenerife",
+                            "9": "Islas Canarias",
+                            "10": "Spain",
+                            "11": "38297",
+                            "12": 12,
+                            "13": "30000.00"
+                        },
+                        {
+                            "0": 20,
+                            "1": "Americh Golf Management SL",
+                            "2": "Mario",
+                            "3": "Suarez",
+                            "4": "964493072",
+                            "5": "964493063",
+                            "6": "C/Letardo",
+                            "7": null,
+                            "8": "Barcelona",
+                            "9": "Cataluña",
+                            "10": "Spain",
+                            "11": "12320",
+                            "12": 12,
+                            "13": "20000.00"
+                        },
+                        {
+                            "0": 21,
+                            "1": "Aloha",
+                            "2": "Cristian",
+                            "3": "Rodrigez",
+                            "4": "916485852",
+                            "5": "914489898",
+                            "6": "C/Roman 3",
+                            "7": null,
+                            "8": "Canarias",
+                            "9": "Canarias",
+                            "10": "Spain",
+                            "11": "35488",
+                            "12": 12,
+                            "13": "50000.00"
+                        },
+                        {
+                            "0": 22,
+                            "1": "El Prat",
+                            "2": "Francisco",
+                            "3": "Camacho",
+                            "4": "916882323",
+                            "5": "916493211",
+                            "6": "Avenida Tibidabo",
+                            "7": null,
+                            "8": "Barcelona",
+                            "9": "Cataluña",
+                            "10": "Spain",
+                            "11": "12320",
+                            "12": 12,
+                            "13": "30000.00"
+                        },
+                        {
+                            "0": 23,
+                            "1": "Sotogrande",
+                            "2": "Maria",
+                            "3": "Santillana",
+                            "4": "915576622",
+                            "5": "914825645",
+                            "6": "C/Paseo del Parque",
+                            "7": null,
+                            "8": "Sotogrande",
+                            "9": "Cadiz",
+                            "10": "Spain",
+                            "11": "11310",
+                            "12": 12,
+                            "13": "60000.00"
+                        },
+                        {
+                            "0": 24,
+                            "1": "Vivero Humanes",
+                            "2": "Federico",
+                            "3": "Gomez",
+                            "4": "654987690",
+                            "5": "916040875",
+                            "6": "C/Miguel Echegaray 54",
+                            "7": null,
+                            "8": "Humanes",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "28970",
+                            "12": 30,
+                            "13": "7430.00"
+                        },
+                        {
+                            "0": 25,
+                            "1": "Fuenla City",
+                            "2": "Tony",
+                            "3": "Muñoz Mena",
+                            "4": "675842139",
+                            "5": "915483754",
+                            "6": "C/Callo 52",
+                            "7": null,
+                            "8": "Fuenlabrada",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "28574",
+                            "12": 5,
+                            "13": "4500.00"
+                        },
+                        {
+                            "0": 26,
+                            "1": "Jardines y Mansiones Cactus SL",
+                            "2": "Eva María",
+                            "3": "Sánchez",
+                            "4": "916877445",
+                            "5": "914477777",
+                            "6": "Polígono Industrial Maspalomas, Nº52",
+                            "7": "Móstoles",
+                            "8": "Madrid",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "29874",
+                            "12": 9,
+                            "13": "76000.00"
+                        },
+                        {
+                            "0": 27,
+                            "1": "Jardinerías Matías SL",
+                            "2": "Matías",
+                            "3": "San Martín",
+                            "4": "916544147",
+                            "5": "917897474",
+                            "6": "C/Francisco Arce, Nº44",
+                            "7": "Bustarviejo",
+                            "8": "Madrid",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "37845",
+                            "12": 9,
+                            "13": "100500.00"
+                        },
+                        {
+                            "0": 28,
+                            "1": "Agrojardin",
+                            "2": "Benito",
+                            "3": "Lopez",
+                            "4": "675432926",
+                            "5": "916549264",
+                            "6": "C/Mar Caspio 43",
+                            "7": null,
+                            "8": "Getafe",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "28904",
+                            "12": 30,
+                            "13": "8040.00"
+                        },
+                        {
+                            "0": 29,
+                            "1": "Top Campo",
+                            "2": "Joseluis",
+                            "3": "Sanchez",
+                            "4": "685746512",
+                            "5": "974315924",
+                            "6": "C/Ibiza 32",
+                            "7": null,
+                            "8": "Humanes",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "28574",
+                            "12": 5,
+                            "13": "5500.00"
+                        },
+                        {
+                            "0": 30,
+                            "1": "Jardineria Sara",
+                            "2": "Sara",
+                            "3": "Marquez",
+                            "4": "675124537",
+                            "5": "912475843",
+                            "6": "C/Lima 1",
+                            "7": null,
+                            "8": "Fuenlabrada",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "27584",
+                            "12": 5,
+                            "13": "7500.00"
+                        },
+                        {
+                            "0": 31,
+                            "1": "Campohermoso",
+                            "2": "Luis",
+                            "3": "Jimenez",
+                            "4": "645925376",
+                            "5": "916159116",
+                            "6": "C/Peru 78",
+                            "7": null,
+                            "8": "Fuenlabrada",
+                            "9": "Madrid",
+                            "10": "Spain",
+                            "11": "28945",
+                            "12": 30,
+                            "13": "3250.00"
+                        },
+                        {
+                            "0": 32,
+                            "1": "france telecom",
+                            "2": "FraÃ§ois",
+                            "3": "Toulou",
+                            "4": "(33)5120578961",
+                            "5": "(33)5120578961",
+                            "6": "6 place d Alleray 15Ã¨me",
+                            "7": null,
+                            "8": "Paris",
+                            "9": null,
+                            "10": "France",
+                            "11": "75010",
+                            "12": 16,
+                            "13": "10000.00"
+                        },
+                        {
+                            "0": 33,
+                            "1": "Musée du Louvre",
+                            "2": "Pierre",
+                            "3": "Delacroux",
+                            "4": "(33)0140205050",
+                            "5": "(33)0140205442",
+                            "6": "Quai du Louvre",
+                            "7": null,
+                            "8": "Paris",
+                            "9": null,
+                            "10": "France",
+                            "11": "75058",
+                            "12": 16,
+                            "13": "30000.00"
+                        },
+                        {
+                            "0": 35,
+                            "1": "Tutifruti S.A",
+                            "2": "Jacob",
+                            "3": "Jones",
+                            "4": "2 9261-2433",
+                            "5": "2 9283-1695",
+                            "6": "level 24, St. Martins Tower.-31 Market St.",
+                            "7": null,
+                            "8": "Sydney",
+                            "9": "Nueva Gales del Sur",
+                            "10": "Australia",
+                            "11": "2000",
+                            "12": 31,
+                            "13": "10000.00"
+                        },
+                        {
+                            "0": 36,
+                            "1": "Flores S.L.",
+                            "2": "Antonio",
+                            "3": "Romero",
+                            "4": "654352981",
+                            "5": "685249700",
+                            "6": "Avenida España",
+                            "7": null,
+                            "8": "Madrid",
+                            "9": "Fuenlabrada",
+                            "10": "Spain",
+                            "11": "29643",
+                            "12": 18,
+                            "13": "6000.00"
+                        },
+                        {
+                            "0": 37,
+                            "1": "The Magic Garden",
+                            "2": "Richard",
+                            "3": "Mcain",
+                            "4": "926523468",
+                            "5": "9364875882",
+                            "6": "Lihgting Park",
+                            "7": null,
+                            "8": "London",
+                            "9": "London",
+                            "10": "United Kingdom",
+                            "11": "65930",
+                            "12": 18,
+                            "13": "10000.00"
+                        },
+                        {
+                            "0": 38,
+                            "1": "El Jardin Viviente S.L",
+                            "2": "Justin",
+                            "3": "Smith",
+                            "4": "2 8005-7161",
+                            "5": "2 8005-7162",
+                            "6": "176 Cumberland Street The rocks",
+                            "7": null,
+                            "8": "Sydney",
+                            "9": "Nueva Gales del Sur",
+                            "10": "Australia",
+                            "11": "2003",
+                            "12": 31,
+                            "13": "8000.00"
+                        }
+                    ],
+                    "columns": [
+                        {
+                            "title": "pk_cliente",
+                            "field": "0",
+                            "dataType": {
+                                "type": 4,
+                                "flags": [
+                                    "SIGNED",
+                                    "ZEROFILL"
+                                ],
+                                "numericPrecision": 10,
+                                "parameterFormatType": "OneOrZero",
+                                "synonyms": [
+                                    "INTEGER",
+                                    "INT4"
+                                ]
+                            },
+                            "inPK": true,
+                            "nullable": false,
+                            "autoIncrement": false
+                        },
+                        {
+                            "title": "nombre_cliente",
+                            "field": "1",
+                            "dataType": {
+                                "type": 17,
+                                "characterMaximumLength": 65535,
+                                "flags": [
+                                    "BINARY",
+                                    "ASCII",
+                                    "UNICODE"
+                                ],
+                                "needsQuotes": true,
+                                "parameterFormatType": "OneOrZero"
+                            },
+                            "inPK": false,
+                            "nullable": false,
+                            "autoIncrement": false
+                        },
+                        {
+                            "title": "nombre_contacto",
+                            "field": "2",
+                            "dataType": {
+                                "type": 17,
+                                "characterMaximumLength": 65535,
+                                "flags": [
+                                    "BINARY",
+                                    "ASCII",
+                                    "UNICODE"
+                                ],
+                                "needsQuotes": true,
+                                "parameterFormatType": "OneOrZero"
+                            },
+                            "inPK": false,
+                            "nullable": true,
+                            "autoIncrement": false,
+                            "default": null
+                        },
+                        {
+                            "title": "apellido_contacto",
+                            "field": "3",
+                            "dataType": {
+                                "type": 17,
+                                "characterMaximumLength": 65535,
+                                "flags": [
+                                    "BINARY",
+                                    "ASCII",
+                                    "UNICODE"
+                                ],
+                                "needsQuotes": true,
+                                "parameterFormatType": "OneOrZero"
+                            },
+                            "inPK": false,
+                            "nullable": true,
+                            "autoIncrement": false,
+                            "default": null
+                        },
+                        {
+                            "title": "telefono",
+                            "field": "4",
+                            "dataType": {
+                                "type": 17,
+                                "characterMaximumLength": 65535,
+                                "flags": [
+                                    "BINARY",
+                                    "ASCII",
+                                    "UNICODE"
+                                ],
+                                "needsQuotes": true,
+                                "parameterFormatType": "OneOrZero"
+                            },
+                            "inPK": false,
+                            "nullable": false,
+                            "autoIncrement": false
+                        },
+                        {
+                            "title": "fax",
+                            "field": "5",
+                            "dataType": {
+                                "type": 17,
+                                "characterMaximumLength": 65535,
+                                "flags": [
+                                    "BINARY",
+                                    "ASCII",
+                                    "UNICODE"
+                                ],
+                                "needsQuotes": true,
+                                "parameterFormatType": "OneOrZero"
+                            },
+                            "inPK": false,
+                            "nullable": false,
+                            "autoIncrement": false
+                        },
+                        {
+                            "title": "linea_direccion1",
+                            "field": "6",
+                            "dataType": {
+                                "type": 17,
+                                "characterMaximumLength": 65535,
+                                "flags": [
+                                    "BINARY",
+                                    "ASCII",
+                                    "UNICODE"
+                                ],
+                                "needsQuotes": true,
+                                "parameterFormatType": "OneOrZero"
+                            },
+                            "inPK": false,
+                            "nullable": false,
+                            "autoIncrement": false
+                        },
+                        {
+                            "title": "linea_direccion2",
+                            "field": "7",
+                            "dataType": {
+                                "type": 17,
+                                "characterMaximumLength": 65535,
+                                "flags": [
+                                    "BINARY",
+                                    "ASCII",
+                                    "UNICODE"
+                                ],
+                                "needsQuotes": true,
+                                "parameterFormatType": "OneOrZero"
+                            },
+                            "inPK": false,
+                            "nullable": true,
+                            "autoIncrement": false,
+                            "default": null
+                        },
+                        {
+                            "title": "ciudad",
+                            "field": "8",
+                            "dataType": {
+                                "type": 17,
+                                "characterMaximumLength": 65535,
+                                "flags": [
+                                    "BINARY",
+                                    "ASCII",
+                                    "UNICODE"
+                                ],
+                                "needsQuotes": true,
+                                "parameterFormatType": "OneOrZero"
+                            },
+                            "inPK": false,
+                            "nullable": false,
+                            "autoIncrement": false
+                        },
+                        {
+                            "title": "region",
+                            "field": "9",
+                            "dataType": {
+                                "type": 17,
+                                "characterMaximumLength": 65535,
+                                "flags": [
+                                    "BINARY",
+                                    "ASCII",
+                                    "UNICODE"
+                                ],
+                                "needsQuotes": true,
+                                "parameterFormatType": "OneOrZero"
+                            },
+                            "inPK": false,
+                            "nullable": true,
+                            "autoIncrement": false,
+                            "default": null
+                        },
+                        {
+                            "title": "pais",
+                            "field": "10",
+                            "dataType": {
+                                "type": 17,
+                                "characterMaximumLength": 65535,
+                                "flags": [
+                                    "BINARY",
+                                    "ASCII",
+                                    "UNICODE"
+                                ],
+                                "needsQuotes": true,
+                                "parameterFormatType": "OneOrZero"
+                            },
+                            "inPK": false,
+                            "nullable": true,
+                            "autoIncrement": false,
+                            "default": null
+                        },
+                        {
+                            "title": "codigo_postal",
+                            "field": "11",
+                            "dataType": {
+                                "type": 17,
+                                "characterMaximumLength": 65535,
+                                "flags": [
+                                    "BINARY",
+                                    "ASCII",
+                                    "UNICODE"
+                                ],
+                                "needsQuotes": true,
+                                "parameterFormatType": "OneOrZero"
+                            },
+                            "inPK": false,
+                            "nullable": true,
+                            "autoIncrement": false,
+                            "default": null
+                        },
+                        {
+                            "title": "fk_representante_ventas",
+                            "field": "12",
+                            "dataType": {
+                                "type": 4,
+                                "flags": [
+                                    "SIGNED",
+                                    "ZEROFILL"
+                                ],
+                                "numericPrecision": 10,
+                                "parameterFormatType": "OneOrZero",
+                                "synonyms": [
+                                    "INTEGER",
+                                    "INT4"
+                                ]
+                            },
+                            "inPK": false,
+                            "nullable": true,
+                            "autoIncrement": false,
+                            "default": null
+                        },
+                        {
+                            "title": "limite_credito",
+                            "field": "13",
+                            "dataType": {
+                                "type": 10,
+                                "flags": [
+                                    "UNSIGNED",
+                                    "ZEROFILL"
+                                ],
+                                "numericPrecision": 65,
+                                "numericScale": 30,
+                                "parameterFormatType": "TwoOrOneOrZero",
+                                "synonyms": [
+                                    "FIXED",
+                                    "NUMERIC",
+                                    "DEC"
+                                ]
+                            },
+                            "inPK": false,
+                            "nullable": true,
+                            "autoIncrement": false,
+                            "default": null
+                        }
+                    ],
+                    "executionInfo": {
+                        "text": "OK, 36 records retrieved in 0.586ms"
+                    },
+                    "totalRowCount": 36,
+                    "hasMoreRows": false,
+                    "currentPage": 0,
+                    "index": 0,
+                    "sql": "SELECT * FROM cliente;",
+                    "updatable": true,
+                    "fullTableName": "cliente"
+                }
+            ]
+        },
+        {
+            "state": {
+                "start": 6,
+                "end": 6,
+                "language": "mysql",
+                "currentSet": 1,
+                "statements": [
+                    {
+                        "delimiter": ";",
+                        "span": {
+                            "start": 0,
+                            "length": 0
+                        },
+                        "contentStart": 0,
+                        "state": 0
+                    }
+                ]
+            },
+            "data": []
+        }
+    ]
+}
